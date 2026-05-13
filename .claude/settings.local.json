@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx next *)",
+      "Bash(taskkill /PID 16084 /F)",
+      "PowerShell(Stop-Process -Id 16084 -Force -ErrorAction SilentlyContinue)"
+    ],
+    "additionalDirectories": [
+      "C:\\",
+      "c:\\Users\\nikit\\OneDrive\\??????? ????"
+    ]
+  }
+}
